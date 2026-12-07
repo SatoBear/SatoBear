@@ -67,6 +67,8 @@ A modern **frontend design** created for JavaLuxe, focusing on Hotel Booking Sys
 
 **Tech Stack:** `Java` <img src="https://skillicons.dev/icons?i=java" />
 
+---
+
 ### 🛘 Kinetiq - Inspired by [DecathlonPh](https://www.decathlon.ph/)
 A modern **frontend design** created for **Kinetiq**, a sports retail website featuring a bold hero section, a 9.9 flash sale, and dedicated pages for All Sports, Kids & Babies, and Travel.
 
